@@ -19,7 +19,7 @@ const aboutData = {
                 "I really enjoy the process of solving a problem by looking for possible solutions. Above all, I like working as a team and assembling these mechanics to bring the game to life step by step, while making the gaming experience as enjoyable as possible for players."
             ],
 
-            media: "images/AboutMe/PhotoAboutMe.jpg"
+            media: "images/AboutMe/Photo_Portfolio_v2_variante_02_Cadre.png"
         },
 
 

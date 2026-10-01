@@ -29,7 +29,7 @@ const contactData = {
         image: "images/AboutMe/CV_Corentin_REMOT_programmer.png",
 
         download:
-            "https://drive.google.com/file/d/1UYUO07I2NKft9tjNCqp8t58tL7t62-gw/view?usp=sharing"
+            "https://drive.google.com/file/d/1pSL7gVRw3g7VsHJ1FOhXV9CkHS8z9C9G/view?usp=sharing"
 
     }
 
