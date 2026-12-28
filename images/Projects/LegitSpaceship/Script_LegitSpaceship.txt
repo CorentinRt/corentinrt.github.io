@@ -16,11 +16,15 @@
         logo: "images/Projects/LegitSpaceship/T_Logo_LegitSpaceship.png",
 
         description: [
-            "From the indie studio behind Have a Nice Death and Unruly Heroes comes NAUTUS, a quirky underwater adventure where the surface is your cozy sanctuary, but the ocean floor is a whole different beast.",
+            "The main trade routes have been shattered, plunging the universe into chaos.",
 
-            "Explore the abyss in your upgradable submarine, face strange creatures, gather resources, and recover mysterious artifacts to uncover what happened to the N.A.U.T.U.S. research team.",
+            "In this completely mad world, you play as a crew of misfits forced to work together to avoid ending up as space dust.",
 
-            "Return to the surface to craft, build, and befriend its eccentric inhabitants before diving even deeper—solo or with up to three friends in online co-op."
+            "Just one goal : to reach our destination… in one piece.",
+
+            "It's the result of two month's work by a team of six people :",
+
+            "- 6 game programmers"
         ],
 
         steam: "",
@@ -28,13 +32,13 @@
         itch: "https://jeremylombard.itch.io/legit-spaceship",
         
         contribution: [
-            "During my third-year placement at the IIM, I had the chance to join the game studio 'Magic Design Studios' ('Have a Nice Death', 'Unruly Heroes') and contribute, as a Gameplay Programmer, to the production of their upcoming title, 'Nautus'.",
+            "This game is my first project completed at UQAC as part of my final year of the Master’s degree in game programming.",
 
-            "During this six-month internship, I was able to gain a lot of experience and develop my skills.",
+            "The main challenge for me here was creating so many different systems within a limited timeframe.",
 
-            "However, the most important part for me was finally being able to get a foot in the door of the industry and work alongside so many highly creative and talented people.",
+            "Furthermore, another challenge was having to take on the roles of the designers and artists, as we didn’t have any on the project.",
 
-            "This further confirmed my desire to continue on this path of game development."
+            "However, I was determined to use asset packs or my own creations rather than relying on artificial intelligence to generate assets."
         ],
 
         gameplayVideos: [
