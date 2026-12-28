@@ -1,0 +1,114 @@
+{
+        //#region LegitSpaceship
+
+        id: "legitspaceship",
+        title: "Legit Spaceship",
+        image: "images/Projects/LegitSpaceship/T_Couverture_LegitSpaceship.png",
+        date: "December, 2026",
+        details: "Group 6 | 2 Months | Unreal Engine | C++ | Blueprint | Couch Game",
+        feature: "Gameplay - Tools - UI - Gamefeel",
+        categories: ["main"],
+        background: "images/Projects/LegitSpaceship/T_Background_LegitSpaceship.png",
+
+
+        /*---- Project Page */
+
+        logo: "images/Projects/LegitSpaceship/T_Logo_LegitSpaceship.png",
+
+        description: [
+            "From the indie studio behind Have a Nice Death and Unruly Heroes comes NAUTUS, a quirky underwater adventure where the surface is your cozy sanctuary, but the ocean floor is a whole different beast.",
+
+            "Explore the abyss in your upgradable submarine, face strange creatures, gather resources, and recover mysterious artifacts to uncover what happened to the N.A.U.T.U.S. research team.",
+
+            "Return to the surface to craft, build, and befriend its eccentric inhabitants before diving even deeper—solo or with up to three friends in online co-op."
+        ],
+
+        steam: "",
+
+        itch: "https://jeremylombard.itch.io/legit-spaceship",
+        
+        contribution: [
+            "During my third-year placement at the IIM, I had the chance to join the game studio 'Magic Design Studios' ('Have a Nice Death', 'Unruly Heroes') and contribute, as a Gameplay Programmer, to the production of their upcoming title, 'Nautus'.",
+
+            "During this six-month internship, I was able to gain a lot of experience and develop my skills.",
+
+            "However, the most important part for me was finally being able to get a foot in the door of the industry and work alongside so many highly creative and talented people.",
+
+            "This further confirmed my desire to continue on this path of game development."
+        ],
+
+        gameplayVideos: [
+            {
+                type: "youtube",
+                url: "https://www.youtube.com/embed/ZVb5Vt8Z5lE",
+                ratio: "16 / 9"
+            },
+            {
+                type: "youtube",
+                url: "https://www.youtube.com/embed/nXvy5dDvSIk",
+                ratio: "16 / 9"
+            }
+        ],
+
+        features: [
+            //#region Features LegitSpaceship
+            {
+                /* 1 */
+                title: "Custom Local Multiplayer",
+
+                description: [
+
+                ],
+
+                media: "images/Projects/LegitSpaceship/.gif"
+            },
+
+            {
+                /* 2 */
+                title: "Players State Machine",
+
+                description: [
+
+                ],
+
+                media: "images/Projects/LegitSpaceship/.gif"
+            },
+
+            {
+                /* 3 */
+                title: "Fight System & Combo",
+
+                description: [
+
+                ],
+
+                media: "images/Projects/LegitSpaceship/.gif"
+            },
+
+            {
+                /* 4 */
+                title: "Interactable Gameplay Elements",
+
+                description: [
+
+                ],
+
+                media: "images/Projects/LegitSpaceship/.gif"
+            },
+
+{
+                /* 5 */
+                title: "Parallax",
+
+                description: [
+
+                ],
+
+                media: "images/Projects/LegitSpaceship/.gif"
+            },
+
+            //#endregion
+        ]
+
+        //#endregion
+    },
