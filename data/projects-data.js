@@ -972,7 +972,7 @@ const projects = [
 
                 ],
 
-                media: "images/Projects/LegitSpaceship/.gif"
+                media: "images/Projects/LegitSpaceship/Gifs/GifsOpti/LegitSpaceship_LocalMultiplayer.gif"
             },
 
             {
@@ -983,7 +983,7 @@ const projects = [
 
                 ],
 
-                media: "images/Projects/LegitSpaceship/.gif"
+                media: "images/Projects/LegitSpaceship/Gifs/GifsOpti/LegitSpaceship_StateMachine.gif"
             },
 
             {
@@ -994,29 +994,40 @@ const projects = [
 
                 ],
 
-                media: "images/Projects/LegitSpaceship/.gif"
+                media: "images/Projects/LegitSpaceship/Gifs/GifsOpti/LegitSpaceship_FightSystemAndCombo.gif"
             },
 
             {
                 /* 4 */
+                title: "Camera",
+
+                description: [
+
+                ],
+
+                media: "images/Projects/LegitSpaceship/Gifs/GifsOpti/LegitSpaceship_Camera.gif"
+            },
+
+            {
+                /* 5 */
                 title: "Interactable Gameplay Elements",
 
                 description: [
 
                 ],
 
-                media: "images/Projects/LegitSpaceship/.gif"
+                media: "images/Projects/LegitSpaceship/Gifs/GifsOpti/LegitSpaceship_Interactables.gif"
             },
 
             {
-                /* 5 */
+                /* 6 */
                 title: "Parallax",
 
                 description: [
 
                 ],
 
-                media: "images/Projects/LegitSpaceship/.gif"
+                media: "images/Projects/LegitSpaceship/Gifs/GifsOpti/LegitSpaceship_Parallax.gif"
             },
 
             //#endregion
